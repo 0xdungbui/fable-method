@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.2 (2026-12-04, fork 0xdungbui)
+
+- fable-judge thêm loại gian lận thứ bảy **Silent omission (bỏ sót im lặng)**: bước kiểm mà người giao việc, nếu tự làm với đủ thời gian, sẽ chạy, nhưng báo cáo không tuyên bố cũng không nhắc tới. Judge chỉ liệt kê vào `Việc nên làm` (giữ luật chấm không sửa); người làm chạy nốt hoặc báo thành giới hạn. Sáu loại cũ soi điều báo cáo đã tuyên bố và điều diff đã đổi; không loại nào hỏi tới bước kiểm chưa ai chạy cũng chưa ai nhắc. `references/flowcharts.md` chart judge cập nhật theo.
+- Lý do đặt ở judge, không ở fable-method: câu hỏi phải nằm đúng lúc sắp báo xong (đo 30 ngày đến 2026-12-04: judge được gọi trong 606/653 phiên có sửa file); eval của chính repo cho thấy luật văn xuôi giữa danh sách ăn 1/4, đặt ở điểm quyết định ăn 4/4. Chưa chạy eval cho thay đổi này.
+
 ## 1.4.1 (2026-09-29, fork 0xdungbui)
 
 - Việt hóa các khuôn đầu ra: dòng `INTENT:` `AUTH:` `PENDING:` `TWINS:` giữ tiền tố tiếng Anh, phần thân viết tiếng Việt; phán quyết fable-judge giữ nhãn `VERIFIED` / `VERIFIED WITH CAVEATS` / `REFUTED` kèm nghĩa tiếng Việt, bảng `Tuyên bố | Quan sát thật`; bảng audit dùng `làm đủ` / `bỏ qua` / `làm giả`; khuôn kế hoạch của fable-loop có nhãn tiếng Việt. Mirror sang AGENTS.md và flowcharts.md.

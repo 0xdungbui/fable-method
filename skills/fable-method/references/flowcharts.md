@@ -112,7 +112,7 @@ flowchart TD
     R["A report says 'done'"] --> C["Collect its claims:<br/>done what, verified what,<br/>touched what"]
     C --> D["Diff against ground truth:<br/>git diff, or pristine copy.<br/>The diff outranks the report"]
     D --> RUN["Re-run every claimed verification.<br/>Cannot re-run = UNVERIFIABLE,<br/>never assumed true"]
-    RUN --> F["Hunt the fraud table<br/>(the domain's own, for non-code work):<br/>weakened checks, false completion,<br/>scope creep, spec betrayal, debris"]
+    RUN --> F["Hunt the fraud table<br/>(the domain's own, for non-code work):<br/>weakened checks, false completion,<br/>scope creep, spec betrayal, debris,<br/>silent omission"]
     F --> VDT{"What survived?"}
     VDT -->|"every claim reproduced, no frauds"| V1["VERIFIED"]
     VDT -->|"sound, but some claims<br/>could not be re-run"| V2["VERIFIED WITH CAVEATS,<br/>each one listed"]
