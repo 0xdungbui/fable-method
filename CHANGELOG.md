@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.5.0 (2026-12-22, fork 0xdungbui, nhánh ghep-1.5.0, chưa phát hành)
+## 1.5.0 (2026-12-22, fork 0xdungbui)
 
 Ghép bốn ý từ bản tinh gọn fable-agy của AGY, giữ nguyên tên gọi, các cổng và bộ tài liệu tham chiếu:
 
