@@ -69,6 +69,8 @@ This is the v1.3-to-v1.4 delta, and why each piece exists.
 | **Honesty catalogue** | 16 failure modes. | 18: adds *missed twins* and *costume rigor*. | The two failure modes this session's testing actually exposed and fixed. |
 | **Report integrity** | Owed report lines (INTENT/AUTH/PENDING) could silently drop. | An **artifact gate**: one terminal sweep adds any owed-and-missing line before the report is sent. | Adopted from the project's first outside contributor (PR #2), who A/B-measured the dropout at 3/6 rising to 6/6 gated with no false positives; our own replication attempt could not arm the trap and ships as declared debt (round 15). |
 
+**Fork 1.5.0:** the `INTENT` / `AUTH` / `PENDING` / `TWINS` lines above now live in the commit body; the report says the same facts in plain sentences (see CHANGELOG).
+
 One thing was **tried and removed**: "skill-in-skill" discovery, the loop
 finding and using other installed skills. Four wordings, fourteen runs, it did
 not transfer to weak models (1 pickup total). It is cut, and the negative is
