@@ -27,7 +27,7 @@ This skill orchestrates the fable-method: read its SKILL.md first; its rules gov
 3. Independent mechanical items (same change across many files, isolated file generation) may fan out to parallel subagents, in one message, with worktree isolation if they could touch the same files.
 4. A surprise mid-execution re-routes per method Step 2 rule 7: say it, then update the plan or go back to Stage 1. Never force the plan through a surprise.
 5. Mid-item ignorance is a pause, not a guess: the moment an edit would carry a fact from memory (a signature, a key, a figure), stop that item, fan out one research subagent per the method's recall gate, and resume when it returns.
-6. Outward-facing checklist items obey the method's authorization gate: no quoted user authorization, no action; the item converts to a proposed next step in the report.
+6. Outward-facing checklist items obey the method's authorization gate: no authorization in the user's own words or standing rule, no action; the item converts to a proposed next step in the report.
 
 ## Stage 3 - VERIFY (adversarially)
 
@@ -38,7 +38,7 @@ This skill orchestrates the fable-method: read its SKILL.md first; its rules gov
 ## Stage 4 - AUDIT and REPORT (the second bookend)
 
 1. Self-audit per fable-method audit mode: for each method step, `làm đủ`, `bỏ qua`, or `làm giả`. Fix what one pass can fix (usually an unverified claim: verify it now or relabel it a caveat).
-2. Deliver per method Step 6, in Vietnamese: outcome in the first sentence, verification evidence shown, honest caveats, follow-ups only if they emerged from the work. No stage names or step numbers in the report; the INTENT, AUTH, PENDING and TWINS lines (each only when owed) are the only method artifacts a report may contain.
+2. Deliver per method Step 6, in Vietnamese: outcome in the first sentence, verification evidence shown, honest caveats, follow-ups only if they emerged from the work. No stage names, step numbers or record-line labels in the report; the INTENT, AUTH, PENDING and TWINS lines (each only when owed) live in the commit body, and the report says what they mean in plain sentences.
 
 ## When NOT to use this loop
 
